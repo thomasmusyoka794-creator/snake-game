@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="start-screen" class="overlay">
+  <h1>Snake</h1>
+  <p>Arrow keys or WASD to move. P to pause.</p>
+  <button id="play-btn">Play</button>
+</div>
+
+<div id="game-over-screen" class="overlay hidden">
+  <h1>Game Over</h1>
+  <p id="final-score"></p>
+  <button id="again-btn">Play Again</button>
+</div>
+
+    <h2>Score: <span id="score">0</span></h2>
+    <p>Best: <span id="best">0</span></p>
+    <label>
+        Speed:
+        <select id="speed">
+            <option value="slow">Slow</option>
+            <option value="normal" selected>Normal</option>
+            <option value="fast">Fast</option>
+        </select>
+    </label>
+    <canvas id="game" width="400" height="400"></canvas>
+    <p>Choose a speed, then press Space to start. Use arrow keys or WASD to move. Press P to pause or resume.</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
